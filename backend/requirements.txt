@@ -23,7 +23,7 @@ pydantic==2.13.4
 email-validator==2.3.0
 
 
-pypdf==6.21.4
+pypdf==7.2.0
 fpdf2==2.8.8
 Pillow==13.0.0
 
